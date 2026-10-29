@@ -1,5 +1,5 @@
 
-# 🎓 PathForge
+# PathForge
 ### Your Path to Smarter Academic Planning
 
 Welcome to the official documentation for **PathForge**, an academic planning platform developed for George Mason University students.
@@ -8,7 +8,7 @@ Our goal is to simplify academic planning by bringing course information, degree
 
 ---
 
-## 📚 Project Documentation
+## Project Documentation
 
 | Section | Description |
 |---|---|
@@ -19,34 +19,34 @@ Our goal is to simplify academic planning by bringing course information, degree
 
 ---
 
-## 🚀 Core Features
+## Core Features
 
-### 🎓 MyStudentHub
+### MyStudentHub
 Students can manage their academic profiles, completed courses, earned credits, career interests, and degree progress.
 
-### 📋 Course Recommender
+### Course Recommender
 Provides personalized course recommendations based on academic progress, degree requirements, and student interests.
 
-### 📖 Course Catalog
+### Course Catalog
 Allows students to browse GMU courses and review descriptions, prerequisites, and credit information.
 
-### 🤖 AI Chatbot
+### AI Chatbot
 Provides interactive assistance with course information and academic planning questions.
 
 ---
 
-## 🖼️ Storyboarding
+## Storyboarding
 
 Our current development focus is **MyStudentHub**.
 
-- [Individual Storyboards](Storyboarding)
+- [Individual Storyboards](https://github.com/SV05TM/PathForge/issues)
 - [MyStudentHub Consolidated Storyboard](MyStudentHub-Consolidated-Storyboard)
 
 These storyboards demonstrate how students interact with the system before and after using MyStudentHub.
 
 ---
 
-## 🛠️ Development
+## Development
 
 We are following an Agile development process using two-week sprints.
 
@@ -54,11 +54,11 @@ GitHub Issues and GitHub Projects are used to organize features, user stories, t
 
 - [GitHub Repository](https://github.com/SV05TM/PathForge)
 - [GitHub Issues](https://github.com/SV05TM/PathForge/issues)
-- [GitHub Project Board](INSERT_PROJECT_URL)
+- [GitHub Project Board](https://github.com/users/SV05TM/projects/6)
 
 ---
 
-## 👥 Development Team
+## Development Team
 
 | Team Member |
 |---|
