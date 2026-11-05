@@ -242,5 +242,5 @@ As a result, advisor interactions and external course catalog integration have b
 
 The revised diagram represents the student-facing functionality demonstrated by our current GUI prototype. Interactions are limited to the screens and interface controls developed during Sprint 1.
 
-The prototype focuses on visual design and navigation rather than complete system functionality. Backend processing, database persistence, automated transcript verification, and personalized recommendation logic are not required for this sprint.
+The prototype focuses on visual design and navigation rather than complete system functionality. Backend processing, database persistence, automated transcript verification, and personalized recommendation logic are not required for this sprint. We used html and css files to create standard website UI with a navbar, buttons, tab links, progress bars, and input fields
 
