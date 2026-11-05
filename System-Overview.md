@@ -2,6 +2,7 @@
 
 
 The MVP is built with static HTML and CSS
+
 index.html: The home page of PathForge. It introduces the degree progression feature and provides the navigation bar linking to every other page.
 
 Mystudenthub.html: The MyStudentHub page, which contains the student profile form for entering academic information and career interests.
