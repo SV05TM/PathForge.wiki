@@ -225,11 +225,7 @@ The Import Academic Record use case includes Verify Imported Courses because stu
 
 The Propose Profile Correction use case extends Review Student Profile because an advisor does not always need to correct information. Proposing a correction is an optional action performed when the advisor identifies an inaccuracy.
 
-# Revision
-
-5. Revised Use Case Diagram – Sprint 1
-
-Overview of Revisions
+## Revision
 
 The original use case diagram represented the complete planned functionality of PathForge's Student Profile feature, including interactions involving students, academic advisors, and the GMU Course Catalog System.
 
