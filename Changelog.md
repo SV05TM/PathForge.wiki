@@ -3,6 +3,7 @@ This wiki page documents changes made to the requirements, architecture, and des
 
 ## Requirement Changes
 * Updated the MyStudentHub feature to allow students to enter and maintain their academic profiles. 
+* Added a page to the website to visually track degree progress using progress bars.
 * Expanded the project requirements to include storing student info and retrieve it when needed.
 
 ## Architecture Changes
