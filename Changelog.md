@@ -7,11 +7,17 @@ This wiki page documents changes made to the requirements, architecture, and des
 * Expanded the project requirements to include storing student info and retrieve it when needed.
 
 ## Architecture Changes
+* User Interface Layer: Displays the website and allows student to interact with the application.
+* Application Layer: Handles business logic for processing student info.
+* Persistence Layer: Stores and retrieves student profile and course information.
 
 ## Design Changes
+* Separated the student profile interface from the business logic of the application.
+* Planned database structures for storing student profiles and course information.
 
 ## When Changes Were Identified
+* We identified these changes during the Business Logic Mini-Sprint and determined we needed to support the business logic and database persistence.
 
-## How Changes Were Accomodated
-
+## How Changes Were Accommodated
+* As a team, we reviewed the existing requirements and design and identified the functionality from the class diagrams we've yet to implement and updated the architecture and implementation plans to support the three layer design to accommodate the UI, Application and Persistence layers.
 
