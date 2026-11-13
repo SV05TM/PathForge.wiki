@@ -175,67 +175,23 @@ I also fixed a missing semicolon in Kaushal's existing course catalog SQL file s
 
 ### 1 — Conceptual Class Diagram
 
-```mermaid
-flowchart TD
-    Nav["Shared navigation"]
-    Nav --> Hub["MyStudentHub"]
-    Nav --> Upload["Upload Transcript"]
-    Nav --> Progress["View Degree Progress"]
-    Nav -.-> Catalog["Course Catalog placeholder"]
-```
 <img width="681" height="382" alt="Class1" src="https://github.com/user-attachments/assets/134a9fde-c823-4589-8794-a452583a54ff" />
 
 **Description:** The diagram illustrates the main concepts and relationships in MyStudebtHub. A student has a profile containing their academic and career information. The profile includes completed courses, career interests, and skills which is data that can be used to provide personalized course recommendations.
 
 ### 2 — Detailed Class Diagram
 
-```mermaid
-flowchart TD
-    Page["PathForge page"]
-    Page --> Header["Header"]
-    Page --> Main["Main content area"]
-    Header --> Brand["PathForge name or logo"]
-    Header --> Nav["Navigation links"]
-    Main --> Intro["Heading and introductory text"]
-    Main --> Feature["Page-specific form or progress display"]
-```
 <img width="222" height="652" alt="Class2" src="https://github.com/user-attachments/assets/1eb72169-9743-43af-9a8e-8484d0fc8168" />
 
 **Description:** The diagram shows the structure of MyStudentHub's three layers, UI, Application, and Persistence. The UI handles the student profile form, the Application layer processes the submitted information and creates the student profile, and the Persistence layer stores the information using localStorage.
 
 ### 3 — Flowchart
 
-```mermaid
-flowchart TD
-    Form["Create Your Student Profile"]
-    Form --> Academic["Academic information"]
-    Form --> Career["Career information"]
-    Form --> Submit["Create Profile button"]
-    Academic --> Credits["Credits Earned"]
-    Academic --> Courses["Completed Courses"]
-    Career --> Interest["Career Interest"]
-    Career --> Skills["Skills"]
-```
-
 <img width="712" height="642" alt="HTML" src="https://github.com/user-attachments/assets/a709effc-f2ac-4efd-82cb-95869fb69f72" />
 
 **Description:** The flowchart shows the step by step process of saving a student profile. The JavaScript identifies the form, listens for the submit event, then when a student submits, it prevents the page from refreshing, collects the info, creates a profile object and saves it to localStorage before displaying a confirmation message.
 
 ### 4 — Structure Diagram
-
-```mermaid
-stateDiagram-v2
-    state "Home page" as Home
-    state "MyStudentHub" as Hub
-    state "Transcript page" as Transcript
-    state "Degree progress page" as Progress
-
-    Home --> Hub: Open MyStudentHub
-    Hub --> Transcript: Click Upload Transcript
-    Hub --> Progress: Click View Degree Progress
-    Transcript --> Hub: Click MyStudentHub
-    Progress --> Hub: Click MyStudentHub
-```
 
 <img width="617" height="682" alt="Structure Diagram" src="https://github.com/user-attachments/assets/4a64a1ec-78f9-4d09-b8c1-699bc798a498" />
 
