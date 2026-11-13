@@ -173,9 +173,7 @@ I also fixed a missing semicolon in Kaushal's existing course catalog SQL file s
 - [Completed-course validation and inline errors (`1b871ab`)](https://github.com/SV05TM/PathForge/commit/1b871ab)
 ## Karby — Frontend Layout and UI Design
 
-Karby worked on how the pages are organized and presented. These diagrams focus on page structure and navigation, not the JavaScript that submits forms, calculates progress, or uploads files.
-
-### 1 — PathForge Site Map
+### 1 — Conceptual Class Diagram
 
 ```mermaid
 flowchart TD
@@ -185,10 +183,11 @@ flowchart TD
     Nav --> Progress["View Degree Progress"]
     Nav -.-> Catalog["Course Catalog placeholder"]
 ```
+<img width="681" height="382" alt="Class1" src="https://github.com/user-attachments/assets/134a9fde-c823-4589-8794-a452583a54ff" />
 
-**Description:** The navigation gives students direct access to the three MyStudentHub pages. Course Catalog is shown as a placeholder because its link does not open a catalog page in this version.
+**Description:** The diagram illustrates the main concepts and relationships in MyStudebtHub. A student has a profile containing their academic and career information. The profile includes completed courses, career interests, and skills which is data that can be used to provide personalized course recommendations.
 
-### 2 — Shared Page Layout
+### 2 — Detailed Class Diagram
 
 ```mermaid
 flowchart TD
@@ -200,10 +199,11 @@ flowchart TD
     Main --> Intro["Heading and introductory text"]
     Main --> Feature["Page-specific form or progress display"]
 ```
+<img width="222" height="652" alt="Class2" src="https://github.com/user-attachments/assets/1eb72169-9743-43af-9a8e-8484d0fc8168" />
 
-**Description:** The pages use a shared header and navigation pattern. The main content changes depending on whether the student is entering profile information, selecting a transcript, or viewing progress.
+**Description:** The diagram shows the structure of MyStudentHub's three layers, UI, Application, and Persistence. The UI handles the student profile form, the Application layer processes the submitted information and creates the student profile, and the Persistence layer stores the information using localStorage.
 
-### 3 — MyStudentHub Form Layout
+### 3 — Flowchart
 
 ```mermaid
 flowchart TD
@@ -217,9 +217,11 @@ flowchart TD
     Career --> Skills["Skills"]
 ```
 
-**Description:** The form groups the fields students see before submitting. This diagram documents the layout. Collecting the values and sending them to the API are handled separately in `script.js`.
+<img width="712" height="642" alt="HTML" src="https://github.com/user-attachments/assets/a709effc-f2ac-4efd-82cb-95869fb69f72" />
 
-### 4 — Student Navigation Flow
+**Description:** The flowchart shows the step by step process of saving a student profile. The JavaScript identifies the form, listens for the submit event, then when a student submits, it prevents the page from refreshing, collects the info, creates a profile object and saves it to localStorage before displaying a confirmation message.
+
+### 4 — Structure Diagram
 
 ```mermaid
 stateDiagram-v2
@@ -235,7 +237,9 @@ stateDiagram-v2
     Progress --> Hub: Click MyStudentHub
 ```
 
-**Description:** This shows common paths through the site. Each arrow represents a navigation link, not an API call or a requirement to visit the pages in that order.
+<img width="617" height="682" alt="Structure Diagram" src="https://github.com/user-attachments/assets/4a64a1ec-78f9-4d09-b8c1-699bc798a498" />
+
+**Description:** The diagram shows how the student interacts with MyStudentHub to create and save their profile. After the student enters their information and submits it, script.js collects the data and creates a student profile object. This is converted into a JSON string and saved to the browser's localStorage and then the student receives an alert.
 
 **Related files:** `index.html`, `mystudenthub.html`, `progress.html`, and `transcript.html`
 
