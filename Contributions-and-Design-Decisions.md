@@ -2,11 +2,11 @@
 The PathForge project uses several technologies and tools to develop our academic and career advising web application.
 
 ## Contributions
-* Karby: 
-* Anirudth: 
-* Kaushal: 
-* Saul: 
-* David: 
+* Karby: Worked on the frontend display including UI design choices. (Files: progress.html, transcript.html, index.html, mystudenthub.html)
+* Anirudth: Worked on javascript implementation including saving the profile and working on backend logic. (Files: script.js (100%), server.js (50%))
+* Kaushal: Worked on database creation and javscript for the progress functionality. (Files: computer_science.sql, progress.js)
+* Saul: Worked on transcript APIs and backend implementation. (Files: app.js, server.js)
+* David: Worked on transcript implementation including the design of the size of the file upload. (Files: )
 
 ## Kaushal
 
