@@ -27,10 +27,16 @@ Description: This conceptial class diagram is a simpler version of the detailed 
 
 3 - 
 <img width="524" height="432" alt="IMG_2230" src="https://github.com/user-attachments/assets/ca359d15-345e-42ff-8540-90e0aff15bee" />
+Description: This is a more broad sequence diagram that illustrates the architecture of the User and how they communicate with the three layers of
+UI, business logic, and Database. The diagram shows how the students profile is saved as a JSON, and that information is used by the backend
+to match courses with the database, and the returned information is used to update the degree progress. These are shown in my implementation of the
+database and my frontend code where progress.js recieves information from the backend and sends functionality to the frontend. 
 
 
 4 - 
 <img width="524" height="432" alt="IMG_2231" src="https://github.com/user-attachments/assets/87566ed1-5ab4-44f6-b2dd-d8da4ce69f56" />
+Description: This is a more detailed sequence diagram that illustrates much of the same as the broad one, but it goes more in detail about
+which files hold which functions and it shows the development of the information in JSON format, and where key functionalities are taking place. Once again, these are shown in my implementation of the database and frontend.
 
 
 
