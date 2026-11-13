@@ -171,3 +171,141 @@ I also fixed a missing semicolon in Kaushal's existing course catalog SQL file s
 
 - [Transcript upload and profile API integration (`f96f850`)](https://github.com/SV05TM/PathForge/commit/f96f850)
 - [Completed-course validation and inline errors (`1b871ab`)](https://github.com/SV05TM/PathForge/commit/1b871ab)
+## Karby — Frontend Layout and UI Design
+
+Karby worked on how the pages are organized and presented. These diagrams focus on page structure and navigation, not the JavaScript that submits forms, calculates progress, or uploads files.
+
+### 1 — PathForge Site Map
+
+```mermaid
+flowchart TD
+    Nav["Shared navigation"]
+    Nav --> Hub["MyStudentHub"]
+    Nav --> Upload["Upload Transcript"]
+    Nav --> Progress["View Degree Progress"]
+    Nav -.-> Catalog["Course Catalog placeholder"]
+```
+
+**Description:** The navigation gives students direct access to the three MyStudentHub pages. Course Catalog is shown as a placeholder because its link does not open a catalog page in this version.
+
+### 2 — Shared Page Layout
+
+```mermaid
+flowchart TD
+    Page["PathForge page"]
+    Page --> Header["Header"]
+    Page --> Main["Main content area"]
+    Header --> Brand["PathForge name or logo"]
+    Header --> Nav["Navigation links"]
+    Main --> Intro["Heading and introductory text"]
+    Main --> Feature["Page-specific form or progress display"]
+```
+
+**Description:** The pages use a shared header and navigation pattern. The main content changes depending on whether the student is entering profile information, selecting a transcript, or viewing progress.
+
+### 3 — MyStudentHub Form Layout
+
+```mermaid
+flowchart TD
+    Form["Create Your Student Profile"]
+    Form --> Academic["Academic information"]
+    Form --> Career["Career information"]
+    Form --> Submit["Create Profile button"]
+    Academic --> Credits["Credits Earned"]
+    Academic --> Courses["Completed Courses"]
+    Career --> Interest["Career Interest"]
+    Career --> Skills["Skills"]
+```
+
+**Description:** The form groups the fields students see before submitting. This diagram documents the layout. Collecting the values and sending them to the API are handled separately in `script.js`.
+
+### 4 — Student Navigation Flow
+
+```mermaid
+stateDiagram-v2
+    state "Home page" as Home
+    state "MyStudentHub" as Hub
+    state "Transcript page" as Transcript
+    state "Degree progress page" as Progress
+
+    Home --> Hub: Open MyStudentHub
+    Hub --> Transcript: Click Upload Transcript
+    Hub --> Progress: Click View Degree Progress
+    Transcript --> Hub: Click MyStudentHub
+    Progress --> Hub: Click MyStudentHub
+```
+
+**Description:** This shows common paths through the site. Each arrow represents a navigation link, not an API call or a requirement to visit the pages in that order.
+
+**Related files:** `index.html`, `mystudenthub.html`, `progress.html`, and `transcript.html`
+
+---
+
+## Anirudh — Student Profile JavaScript and Backend Setup
+
+Anirudh worked on collecting and saving student profile information in the browser and contributed to the backend setup. These diagrams show his work in the context of the current implementation, including Saul’s later API integration changes.
+
+### 1 — Student Profile Data Model
+
+```mermaid
+classDiagram
+    class StudentProfile {
+        credits
+        courses
+        career
+        skills
+    }
+    class MyStudentHubForm
+    class LocalStorage
+
+    MyStudentHubForm --> StudentProfile : supplies values
+    LocalStorage --> StudentProfile : stores a browser copy
+```
+
+**Description:** The profile object groups the four values collected from the form. It represents JavaScript data, not a class declared in the code or a record saved in MySQL.
+
+### 2 — Where the Profile Data Goes
+
+```mermaid
+flowchart TD
+    Form["MyStudentHub form"] --> Script["script.js builds the profile object"]
+    Script --> API["POST /api/profile"]
+    API --> Result["Successful response with degree progress"]
+    Result --> Profile["Save the profile in localStorage"]
+    Result --> Progress["Save the progress result in sessionStorage"]
+```
+
+**Description:** Anirudh worked on collecting and storing the profile. The current flow also sends the profile as JSON and checks the response before saving either value. The profile and the progress result are stored separately.
+
+### 3 — Form Submission Outcomes
+
+```mermaid
+flowchart TD
+    Submit["Submit profile"] --> Request["Send profile JSON"]
+    Request --> Check{"Successful response with progress?"}
+    Check -->|Yes| Save["Save profile and progress"]
+    Save --> Open["Open progress.html"]
+    Check -->|No| Error["Show an inline error and stay on the form"]
+```
+
+**Description:** The form opens the progress page only after it receives a successful response containing progress. The API response checks and inline error handling reflect Saul’s later updates to the shared profile script.
+
+### 4 — Backend Startup Sequence
+
+```mermaid
+sequenceDiagram
+    participant App as app.js
+    participant Config as server.js
+    participant DB as MySQL
+
+    App->>Config: Import the database module
+    Config->>Config: Load environment settings and create a pool
+    Config->>DB: Query the computer_science table
+    DB-->>Config: Return course catalog rows
+    Config-->>App: Export the connection pool
+    App->>App: Start listening for requests
+```
+
+**Description:** The startup query checks that the backend can read the existing course catalog before Express starts listening. It does not create the catalog or save student profiles.
+
+**Related files:** `script.js`, `server.js`, and `app.js`
