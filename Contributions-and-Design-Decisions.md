@@ -14,11 +14,15 @@ The PathForge project uses several technologies and tools to develop our academi
 1 - 
 <img width="524" height="432" alt="IMG_2228" src="https://github.com/user-attachments/assets/d06249ec-8b66-4fd8-b69e-3de4d2ecb4ea" />
 
-Description: The basic relationship for this 
+Description: The basic relationship for this detailed conceptial class diagram is that the student is able to give courses that they
+have completed, and they can also view their degree progress which is made up of the courses they have taken. These are the three main objects
+that connect out initial MVP together, and it is seen through my implemntation of the database which holds courses and, I also implemnted the progress.js which holds student and progress information.
 
 
 2 - 
 <img width="524" height="432" alt="IMG_2229" src="https://github.com/user-attachments/assets/75534716-a037-42f9-afd6-4c31a0ce43ec" />
+
+Description: This conceptial class diagram is a simpler version of the detailed class diagram as it does not have the relationship links, nor does it have the specific attributed of the object, but it works the same way as it connects degree progression and courses to the student, and i implemented this through the database and progress.js.
 
 
 3 - 
