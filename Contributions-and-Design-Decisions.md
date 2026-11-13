@@ -14,6 +14,8 @@ The PathForge project uses several technologies and tools to develop our academi
 1 - 
 <img width="524" height="432" alt="IMG_2228" src="https://github.com/user-attachments/assets/d06249ec-8b66-4fd8-b69e-3de4d2ecb4ea" />
 
+Description: The basic relationship for this 
+
 
 2 - 
 <img width="524" height="432" alt="IMG_2229" src="https://github.com/user-attachments/assets/75534716-a037-42f9-afd6-4c31a0ce43ec" />
