@@ -2,9 +2,8 @@
 The PathForge project uses several technologies and tools to develop our academic and career advising web application.
 
 
-## Design Diagrams
+## Kaushal
 
-Kaushal
 
 1 - 
 <img width="524" height="432" alt="IMG_2228" src="https://github.com/user-attachments/assets/d06249ec-8b66-4fd8-b69e-3de4d2ecb4ea" />
