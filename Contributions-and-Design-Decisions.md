@@ -82,9 +82,13 @@ which files hold which functions and it shows the development of the information
 <img width="592" height="775" alt="newTranscript_PDF_Validation_Activity_Diagram drawio" src="https://github.com/user-attachments/assets/c08fadc3-daf1-43cf-a811-9d5cc14b81db" />
 
 
-## Saul Villatoro
+## Saul Villatoro — Transcript Upload Backend and API Integration
 
-I connected the MyStudentHub form to `POST /api/profile` and implemented the transcript upload endpoint at `POST /api/transcripts`. I also wired the transcript page to its upload script and added `uploads/` to `.gitignore` so uploaded documents are not committed. The four diagrams below show how the transcript upload works.
+David Maravilla wrote most of the transcript page and client-side upload script in `PathForge/frontend/transcript.html` and `PathForge/frontend/transcript.js`. I implemented the Express upload endpoint in `PathForge/backend/app.js` and made the integration changes needed to connect David’s frontend to it. That included sending the PDF directly as `application/pdf` and handling the server’s response. I also added `uploads/` to `.gitignore` so uploaded files are not committed.
+
+Separately, I aligned the MyStudentHub form and backend on `POST /api/profile` and updated the form to check the API response before saving the result in browser storage and opening the progress page.
+
+The four diagrams below document how David’s frontend and my backend work together. They show the full upload flow, including parts I did not write.
 
 ### 1 — Conceptual Class Diagram
 
@@ -92,79 +96,76 @@ I connected the MyStudentHub form to `POST /api/profile` and implemented the tra
 classDiagram
     class Student
     class TranscriptPDF
-    class SavedTranscript
+    class StoredTranscript
 
     Student --> TranscriptPDF : selects for upload
-    TranscriptPDF --> SavedTranscript : saved when accepted
+    TranscriptPDF --> StoredTranscript : becomes a stored file if accepted
 ```
 
-**Description:** A student selects a PDF and submits it for upload. If the server accepts and saves the file, it returns a unique upload ID. `SavedTranscript` represents the PDF stored on disk. It is not a MySQL record, and the current implementation does not link it to a student profile.
-
-**Related code:** `PathForge/frontend/transcript.js` and `PathForge/backend/app.js`
+**Description:** A student selects a PDF to upload. If the backend accepts and saves it, the system returns an upload ID. `StoredTranscript` represents a PDF stored on disk, not a MySQL record. The current implementation does not link the uploaded file to a student profile.
 
 ### 2 — Detailed Module Diagram
 
 ```mermaid
 flowchart LR
-    Page["transcript.html<br/>Upload form"] --> Client["transcript.js<br/>validateTranscript(file)<br/>showStatus(message)<br/>resetSelection()"]
-    Client --> Route["app.js<br/>POST /api/transcripts<br/>express.raw()"]
-    Route --> Storage["uploads/<br/>PDF named by generated ID"]
+    Page["transcript.html<br/>Upload form"] --> Client["transcript.js<br/>Validate selection and show status"]
+    Client -->|"Raw PDF bytes"| Route["app.js<br/>POST /api/transcripts"]
+    Route -->|"Write PDF using generated ID"| Storage["uploads/"]
 ```
 
-**Description:** The page loads `transcript.js` after the form. The script validates the selection, displays status messages, and sends the raw PDF bytes to Express. The route enforces a 10 MB request limit, checks that the file starts with `%PDF-`, and saves it under a generated ID. I used Express’s built-in raw-body middleware so the feature does not need a separate upload library.
-
-**Related code:** `PathForge/frontend/transcript.html`, `PathForge/frontend/transcript.js`, and `PathForge/backend/app.js`
+**Description:** David’s frontend provides the upload form, file selection, client-side validation, and status messages. My integration changes connect that frontend to the Express endpoint. On the server, `express.raw()` reads the PDF bytes and enforces the 10 MB limit. The route checks the PDF header, generates an ID, and saves the file as `<id>.pdf` in `uploads/`. I used Express’s built-in middleware so the upload does not need a separate library.
 
 ### 3 — Successful Transcript Upload Sequence Diagram
 
 ```mermaid
 sequenceDiagram
     actor Student
-    participant Browser as transcript.js
+    participant UI as transcript.js
     participant API as Express upload route
     participant Disk as Local file storage
 
-    Student->>Browser: Select PDF and click Upload Selected Transcript
-    Browser->>Browser: Validate selected file
-    Browser->>API: POST /api/transcripts with PDF bytes
-    API->>API: Check size limit and PDF header
+    Student->>UI: Select a PDF
+    UI->>UI: Validate selection
+    Student->>UI: Click Upload Selected Transcript
+    UI->>API: POST /api/transcripts with PDF bytes
+    API->>API: Enforce size limit and check PDF header
     API->>Disk: Save PDF under generated ID
     Disk-->>API: File write completes
-    API-->>Browser: 201 Created with upload ID
-    Browser-->>Student: Show success and reset file selection
+    API-->>UI: 201 Created with upload ID
+    UI-->>Student: Show success and reset selection
 ```
 
-**Description:** The server only reports success after the file is written. The browser checks that the response succeeded and contains an ID before showing **Transcript saved successfully!** I verified this flow by confirming that an uploaded PDF appeared in `uploads/`.
-
-**Related code:** `PathForge/frontend/transcript.js` and `PathForge/backend/app.js`
+**Description:** David’s frontend handles selection and browser validation. My backend returns success only after the PDF is written to disk. The browser checks that the response succeeded and contains an upload ID before showing **Transcript saved successfully!** I verified that an uploaded PDF appeared in `uploads/`.
 
 ### 4 — Rejected Transcript Upload Sequence Diagram
 
 ```mermaid
 sequenceDiagram
     actor Student
-    participant Browser as transcript.js
+    participant UI as transcript.js
     participant API as Express upload route
 
-    Student->>Browser: Select a file
-    Browser->>Browser: Check file type, name, and size
+    Student->>UI: Select a file
+    UI->>UI: Check name, type, and size
     alt File fails browser validation
-        Browser-->>Student: Show validation error without sending a request
-    else File passes browser validation but has an invalid PDF header
-        Student->>Browser: Click Upload Selected Transcript
-        Browser->>API: POST /api/transcripts with file bytes
-        API->>API: Reject invalid PDF header without saving
-        API-->>Browser: 400 Bad Request with error message
-        Browser-->>Student: Display upload error
+        UI-->>Student: Show validation error without sending a request
+    else File passes browser checks but has an invalid PDF header
+        Student->>UI: Click Upload Selected Transcript
+        UI->>API: POST /api/transcripts with file bytes
+        API->>API: Reject invalid header without writing a file
+        API-->>UI: 400 Bad Request with error message
+        UI-->>Student: Show upload error
     end
 ```
 
-**Description:** The browser rejects unsupported, empty, or oversized files before upload. The server checks the file bytes independently because a `.pdf` filename alone does not establish that the file is a PDF. A file with an invalid header is rejected without being saved.
+**Description:** David’s client-side checks reject unsupported, empty, or oversized files before upload. My backend checks the file bytes independently because a `.pdf` filename alone does not make a file a PDF. If the expected header is missing, the route returns `400 Bad Request` without saving the file.
 
-**Related code:** `PathForge/frontend/transcript.js` and `PathForge/backend/app.js`
+### Code and Review
 
-**MVP scope:** Transcript upload stores PDFs locally. It does not extract courses, create a student profile from the file, or update degree progress. Degree progress is calculated separately from courses entered manually in MyStudentHub.
+- **Frontend implementation** — David Maravilla wrote most of `PathForge/frontend/transcript.html` and `PathForge/frontend/transcript.js`. Saul Villatoro made integration changes to connect the frontend to the upload API.
+- **Backend implementation** — Saul Villatoro implemented the transcript upload route in `PathForge/backend/app.js` and added `uploads/` to `.gitignore`.
+- **Shared contribution percentages** — [Add the percentages agreed on by David and Saul for the shared frontend work.]
+- **Implementation commit** — [Connect profile API and add transcript PDF upload (`f96f850`)](https://github.com/SV05TM/PathForge/commit/f96f850)
+- **Peer review** — [Add the reviewer’s name and a link to their approval after the diagrams are reviewed.]
 
-**Implementation commit:** [Connect profile API and add transcript PDF upload (`f96f850`)](https://github.com/SV05TM/PathForge/commit/f96f850)
-
-**Peer review:** Pending. Add the reviewer’s name and a link to their approval here.
+**MVP scope:** Transcript upload stores PDFs locally. It does not extract courses, create a profile from the PDF, or update degree progress. Degree progress is calculated separately from courses entered manually in MyStudentHub.
