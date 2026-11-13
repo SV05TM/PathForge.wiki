@@ -134,26 +134,20 @@ sequenceDiagram
 
 **Description:** The backend returns success only after the file is written. The browser checks that the response contains an upload ID before showing the success message.
 
-### 4 — Invalid File Upload Sequence Diagram
+### 4 — Server Rejects an Invalid PDF
 
 ```mermaid
 sequenceDiagram
-    actor Student
-    participant UI as transcript.js
-    participant API as Express upload route
+    participant Browser as Browser
+    participant Server as Express upload route
 
-    Student->>UI: Select a file
-    alt File fails browser validation
-        UI-->>Student: Show error without sending the file
-    else File passes browser checks but lacks a PDF header
-        Student->>UI: Submit the selected file
-        UI->>API: POST file bytes
-        API-->>UI: 400 Bad Request
-        UI-->>Student: Show upload error
-    end
+    Browser->>Server: Send selected file
+    Server->>Server: Check for the PDF header
+    Server-->>Browser: Return 400 Bad Request
+    Note over Browser: Show the upload error
 ```
 
-**Description:** David’s frontend checks the selected file before sending it. My backend independently checks the PDF header and returns an error without saving the file if the header is missing.
+**Description:** If the file doesn’t start with the expected PDF header, Express returns `400 Bad Request` without saving it. The browser shows the error. David’s frontend validation happens before this request and is covered in his diagram.
 
 ### Team Credits
 
