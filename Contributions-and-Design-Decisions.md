@@ -159,6 +159,15 @@ sequenceDiagram
 
 **MVP scope:** Transcript upload saves the PDF locally. It does not extract courses or update degree progress. Progress is calculated separately from courses entered manually.
 
-**Implementation commit:** [Connect profile API and add transcript PDF upload](https://github.com/SV05TM/PathForge/commit/f96f850)
+### Profile Validation and SQL Setup
 
-**Peer review:** [Add the reviewer’s first name and approval link once reviewed.]
+I made **Completed Courses** required on MyStudentHub and added server-side validation to reject blank or comma-only entries. The backend standardizes course codes and removes duplicates before looking them up in MySQL. If none of the courses match, the form displays an error below the field and keeps the student's entries.
+
+When some courses match, the API calculates progress from the recognized courses and returns the unmatched codes in `unknownCourses`. The progress page does not display those codes yet.
+
+I also fixed a missing semicolon in Kaushal's existing course catalog SQL file so it can be imported on a fresh setup. I did not create the catalog or the original profile form. Anirudh worked on the original profile JavaScript, and my changes added API validation and inline error handling.
+
+**Implementation commits**
+
+- [Transcript upload and profile API integration (`f96f850`)](https://github.com/SV05TM/PathForge/commit/f96f850)
+- [Completed-course validation and inline errors (`1b871ab`)](https://github.com/SV05TM/PathForge/commit/1b871ab)
