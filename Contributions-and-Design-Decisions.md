@@ -1,6 +1,12 @@
 # Overview
 The PathForge project uses several technologies and tools to develop our academic and career advising web application.
 
+## Contributions
+* Karby: 
+* Anirudth: 
+* Kaushal: 
+* Saul: 
+* David: 
 
 ## Kaushal
 
