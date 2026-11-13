@@ -177,7 +177,7 @@ I also fixed a missing semicolon in Kaushal's existing course catalog SQL file s
 
 <img width="681" height="382" alt="Class1" src="https://github.com/user-attachments/assets/134a9fde-c823-4589-8794-a452583a54ff" />
 
-**Description:** The diagram illustrates the main concepts and relationships in MyStudebtHub. A student has a profile containing their academic and career information. The profile includes completed courses, career interests, and skills which is data that can be used to provide personalized course recommendations.
+**Description:** The diagram illustrates the main concepts and relationships in MyStudentHub. A student has a profile containing their academic and career information. The profile includes completed courses, career interests, and skills which is data that can be used to provide personalized course recommendations.
 
 ### 2 — Detailed Class Diagram
 
