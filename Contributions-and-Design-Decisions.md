@@ -319,6 +319,21 @@ sequenceDiagram
 **UPDATED SEQUENCE DIAGRAM #2**
 <img width="500" height="600" alt="IMG_2241" src="https://github.com/user-attachments/assets/23389a5f-fd60-4099-9a69-9e0cfc376311" />
 
+## Karby
+
+**Layered Architecture Diagram**
+<img width="402" height="262" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/bdca82cf-3d0b-4402-bd9c-1fc3861001d3" />
+
+**Sequence Diagram**
+<img width="512" height="512" alt="Untitled Diagram drawio-1" src="https://github.com/user-attachments/assets/63cc39c5-f4cb-4780-976d-fb8ed9c1a95f" />
+
+**Activity Diagram**
+<img width="492" height="403" alt="diagram4 drawio" src="https://github.com/user-attachments/assets/6f2aa0b6-4e64-4ffb-9a7e-a535dc9f7c56" />
+
+**Component Diagram**
+<img width="329" height="332" alt="Untitled Diagram drawio-2" src="https://github.com/user-attachments/assets/5ef44c69-5696-40ff-b390-07230a1a837b" />
+
+
 
 
 
