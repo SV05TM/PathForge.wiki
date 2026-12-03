@@ -304,11 +304,11 @@ sequenceDiagram
 
 ## Kaushal
 
-**UPDATED CLASS MODULE DIAGRAM**
+**UPDATED DETAILED CLASS MODULE DIAGRAM**
 <img width="500" height="600" alt="IMG_2244" src="https://github.com/user-attachments/assets/df53c71f-49bf-4397-849b-a0b4e78cea91" />
 
 
-**UPDATED DETAILED CLASS MODULE DIAGRAM**
+**UPDATED CLASS MODULE DIAGRAM**
 <img width="500" height="600" alt="IMG_2243" src="https://github.com/user-attachments/assets/1ae1fc67-6e38-4f6b-aa3d-91378dec0cb5" />
 
 
