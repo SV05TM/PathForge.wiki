@@ -302,6 +302,21 @@ sequenceDiagram
 
 <img width="592" height="775" alt="newTranscript_PDF_Validation_Activity_Diagram drawio (1)" src="https://github.com/user-attachments/assets/02516da7-bfdc-4228-99e9-c2d597b4bfad" />
 
+## Kaushal
+
+**UPDATED CLASS MODULE DIAGRAM**
+<img width="3024" height="4032" alt="IMG_2244" src="https://github.com/user-attachments/assets/75ca9e54-de1c-4261-a303-ddb1cc30c05b" />
+
+
+**UPDATED DETAILED CLASS MODULE DIAGRAM**
+<img width="4032" height="3024" alt="IMG_2243" src="https://github.com/user-attachments/assets/a4871a23-74ac-4c21-a5a4-42f4fb9ee9bf" />
+
+**UPDATED SEQUENCE DIAGRAM #1**
+<img width="4032" height="3024" alt="IMG_2242" src="https://github.com/user-attachments/assets/79658835-6879-498a-b6f7-1e969a11ce4c" />
+
+**UPDATED SEQUENCE DIAGRAM #2**
+<img width="4032" height="3024" alt="IMG_2241" src="https://github.com/user-attachments/assets/5b76766c-d418-4c59-af61-f16ee0cdc3c6" />
+
 
 
 
