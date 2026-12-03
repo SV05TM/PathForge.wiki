@@ -305,18 +305,20 @@ sequenceDiagram
 ## Kaushal
 
 **UPDATED CLASS MODULE DIAGRAM**
-<img width="4032" height="3024" alt="IMG_2244" src="https://github.com/user-attachments/assets/df53c71f-49bf-4397-849b-a0b4e78cea91" />
-
+<img width="500" height="600" alt="IMG_2244" src="https://github.com/user-attachments/assets/df53c71f-49bf-4397-849b-a0b4e78cea91" />
 
 
 **UPDATED DETAILED CLASS MODULE DIAGRAM**
-<img width="500" height="600" alt="IMG_2243" src="https://github.com/user-attachments/assets/a4871a23-74ac-4c21-a5a4-42f4fb9ee9bf" />
+<img width="500" height="600" alt="IMG_2243" src="https://github.com/user-attachments/assets/1ae1fc67-6e38-4f6b-aa3d-91378dec0cb5" />
+
 
 **UPDATED SEQUENCE DIAGRAM #1**
-<img width="500" height="600" alt="IMG_2242" src="https://github.com/user-attachments/assets/79658835-6879-498a-b6f7-1e969a11ce4c" />
+<img width="500" height="600" alt="IMG_2242" src="https://github.com/user-attachments/assets/600993b3-b530-4067-b64e-a306b001aa52" />
+
 
 **UPDATED SEQUENCE DIAGRAM #2**
-<img width="500" height="600" alt="IMG_2241" src="https://github.com/user-attachments/assets/5b76766c-d418-4c59-af61-f16ee0cdc3c6" />
+<img width="500" height="600" alt="IMG_2241" src="https://github.com/user-attachments/assets/23389a5f-fd60-4099-9a69-9e0cfc376311" />
+
 
 
 
