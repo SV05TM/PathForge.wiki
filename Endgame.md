@@ -1,5 +1,11 @@
 # Endgame
 
+## Change Log
+During this final sprint, we made several changes to our requirements, software design, and implementation to improve usability and functionality of PathForge.
+* We added Patriot AI integration into MyStudentHub to allow student to receive personalized assistance to common questions.
+* We worked on a course catalog that allows easy searching up of relevant classes.
+* We updated our software architecture to support improved communication between the frontend, backend, and the external AI service.
+
 ## Technology Used
 Our team used these technologies:
 * HTML: Used for the website's structure.
