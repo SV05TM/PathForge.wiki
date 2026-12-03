@@ -269,3 +269,41 @@ sequenceDiagram
 **Description:** The startup query checks that the backend can read the existing course catalog before Express starts listening. It does not create the catalog or save student profiles.
 
 **Related files:** `script.js`, `server.js`, and `app.js`
+
+
+## ENDGAME SPRINT - UPDATED CLASS MODULE DIAGRAMS
+
+## DAVID
+
+
+**UPDATED CLASS MODULE DIAGRAM**
+
+<img width="512" height="542" alt="updateClassModuleDiagram drawio" src="https://github.com/user-attachments/assets/76c8858c-4454-4ab9-aec4-123d721a7966" />
+
+
+
+**UPDATED TRANSCRIPT UPLOAD SEQUENCE DIAGRAM**
+
+
+<img width="627" height="542" alt="transcriptuploadsequencediagram drawio" src="https://github.com/user-attachments/assets/5320bdd2-25fd-4831-b2b7-11aa92450b46" />
+
+
+
+**CHANGE SELECTED TRANSCRIPT**
+
+
+
+<img width="627" height="542" alt="Change Selected Transcript drawio" src="https://github.com/user-attachments/assets/b57e6a10-76f5-4ddf-a02f-eed61fc6c24d" />
+
+
+
+**UPDATED TRANSCRIPT VALIDATION ACTIVITY DIAGRAM**
+
+
+<img width="592" height="775" alt="newTranscript_PDF_Validation_Activity_Diagram drawio (1)" src="https://github.com/user-attachments/assets/02516da7-bfdc-4228-99e9-c2d597b4bfad" />
+
+
+
+
+
+
