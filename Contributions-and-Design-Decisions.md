@@ -305,7 +305,8 @@ sequenceDiagram
 ## Kaushal
 
 **UPDATED CLASS MODULE DIAGRAM**
-<img width="500" height="600" alt="IMG_2244" src="https://github.com/user-attachments/assets/75ca9e54-de1c-4261-a303-ddb1cc30c05b" />
+<img width="4032" height="3024" alt="IMG_2244" src="https://github.com/user-attachments/assets/df53c71f-49bf-4397-849b-a0b4e78cea91" />
+
 
 
 **UPDATED DETAILED CLASS MODULE DIAGRAM**
