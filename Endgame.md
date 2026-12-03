@@ -1,3 +1,16 @@
 # Endgame
 
+## Technology Used
+Our team used these technologies:
+HTML: Used for the website's structure.
+CSS: Used to style and keep a consistent interface.
+JavaScript: Used to interact with the backend, add functionalities for buttons, and collect user info.
+Node.js: Used to execute Java on the backend.
+Express.js: Used to create API endpoints and handle requests from the frontend.
+MySQL: Used to store and retrieve user and class information.
+Patriot AI: Used to generate responses through the AI model.
 
+## What's Next for PathForge?
+When continuing PathForge, the next feature we'd likely implement is our last one, the Recommendation Engine. The engine would likely be done using a points based algorithm, assigning points to a class based on how relevant they'd be to the profile.
+For example, for a class like CS480 Artificial Intelligence would get extra points in the algorithm if the user chose AI as their career interest, and the algorithm would be more likely to recommend it.
+It would also be a good idea to expand the AI chatbot functionality for more common questions.
