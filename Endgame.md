@@ -10,6 +10,10 @@ Our team used these technologies:
 * MySQL: Used to store and retrieve user and class information.
 * Patriot AI: Used to generate responses through the AI model.
 
+## Software Reuse
+We reused some existing software libraries and frameworks throughout the process to reduce development time and avoid creating existing work from scratch.
+As mentioned earlier, we used Express.js for backend API requests and the mysql2 library for communication between the backend and MySQL database.
+
 ## What's Next for PathForge?
 When continuing PathForge, the next feature we'd likely implement is our last one, the Recommendation Engine. The engine would likely be done using a points based algorithm, assigning points to a class based on how relevant they'd be to the profile.
 For example, for a class like CS480 Artificial Intelligence would get extra points in the algorithm if the user chose AI as their career interest, and the algorithm would be more likely to recommend it.
