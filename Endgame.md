@@ -27,12 +27,15 @@ Throughout us developing PathForge, there were several moments during the design
 
 * Retain User Info
 We improved the usability of MyStudentHub info by automatically retreiving and displaying previous saved student profile information when users revisit the page. This prevents students from having the repeatedly enter their completed courses, credits, career interests, and skills and reduce repetitiveness.
+<img width="1887" height="972" alt="saved info" src="https://github.com/user-attachments/assets/343ce200-aaeb-41ba-900b-85c907958faa" />
 
 * Consistency
 While working on the UI for each page, we tried to keep a consistent visual style throughout the website, by reusing the CSS style and HTML structure. This allows users to navigate between different tabs without having to learn a new interface on each page.
+<img width="1891" height="962" alt="consistent" src="https://github.com/user-attachments/assets/9c22347f-544f-431c-9f2f-bb510f73e10a" />
 
 * Easy Access to Assistance
 The AI assistant is accessible through a popup overlay within MyStudentHub. This allows student to receive academic assistance without leaving their student profile page or interrupting their current task.
+<img width="1886" height="907" alt="ai" src="https://github.com/user-attachments/assets/8ce55f6b-aaa3-4053-b13b-2cd13cb10dc7" />
 
 ### Software Design
 During the initial design of Pathforge's planning, we identified that the recommendation engine would require information about the student's completed courses, academic progress, and career interests. To address this dependency, we prioritized MyStudentHub before implementing the Course Recommender. This established a way to collect the information necessary for personalized recommendation.
