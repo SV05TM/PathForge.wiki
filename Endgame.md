@@ -23,6 +23,15 @@ As mentioned earlier, we used Express.js for backend API requests and the mysql2
 ## Meeting With The GTA
 During the meeting with the GTA, we agreed we needed to improve the function of typing in classes for this spring. The GTA mentioned typing in each class for classes taken was far too monotonous. We decided there should be a dropdown that allows users to choose the right class after typing in a few letters and so we implemented it for this final sprint.
 
+## Contributions and Design Decisions
+Design diagrams for this sprint and previous sprints can be found on our Contributions and Design Decisions wiki page.
+
+Kaushal: Worked on the Course Catalog look up feature and the dropdown menu to autofill searches.
+Saul: Implemented automatic retrieval of saved student profile information. 
+Karby: Worked on the Patriot AI UI and functionality.
+Anirudh: Improved frontend data storage for storing a user's degree progress.
+David: Worked on the Upload Transcript tab and functionality and the ability to confirm classes once the transcript is scraped.
+
 ## What's Next for PathForge?
 When continuing PathForge, the next feature we'd likely implement is our last one, the Recommendation Engine. The engine would likely be done using a points based algorithm, assigning points to a class based on how relevant they'd be to the profile.
 For example, for a class like CS480 Artificial Intelligence would get extra points in the algorithm if the user chose AI as their career interest, and the algorithm would be more likely to recommend it.
