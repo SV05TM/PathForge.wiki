@@ -25,11 +25,22 @@ During the meeting with the GTA, we agreed we needed to improve the function of 
 ### UX Design
 Throughout us developing PathForge, there were several moments during the design where we found a focus on the UX experience shaped our product:
 
+* Retain User Info
+We improved the usability of MyStudentHub info by automatically retreiving and displaying previous saved student profile information when users revisit the page. This prevents students from having the repeatedly enter their completed courses, credits, career interests, and skills and reduce repetitiveness.
 
+* Consistency
+While working on the UI for each page, we tried to keep a consistent visual style throughout the website, by reusing the CSS style and HTML structure. This allows users to navigate between different tabs without having to learn a new interface on each page.
+
+* Easy Access to Assistance
+The AI assistant is accessible through a popup overlay within MyStudentHub. This allows student to receive academic assistance without leaving their student profile page or interrupting their current task.
 
 ### Software Design
+During the initial design of Pathforge's planning, we identified that the recommendation engine would require information about the student's completed courses, academic progress, and career interests. To address this dependency, we prioritized MyStudentHub before implementing the Course Recommender. This established a way to collect the information necessary for personalized recommendation.
 
-## Implementation
+For the chatbot during planning, certain questions require input from users while some don't. So the course input field is only displayed when the selected question requires a specific course. This prevents unnecessary information from being displayed and reduces the amount of info the user must provide.
+
+
+### Implementation
 While working on the actual coding and implementation of our design diagrams, we gained a lot of experience working on both frontend and backend technologies, connecting a website to a database, integrating an external AI service and collaborating through Git-Hub.
 Additionally, we also learned the importance of testing individual components first before integrating with all the other components, such as testing the Patriot AI's connection and functionality before integrating it with the frontend.
  
