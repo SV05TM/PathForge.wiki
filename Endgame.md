@@ -30,6 +30,8 @@ Throughout us developing PathForge, there were several moments during the design
 ### Software Design
 
 ## Implementation
+While working on the actual coding and implementation of our design diagrams, we gained a lot of experience working on both frontend and backend technologies, connecting a website to a database, integrating an external AI service and collaborating through Git-Hub.
+Additionally, we also learned the importance of testing individual components first before integrating with all the other components, such as testing the Patriot AI's connection and functionality before integrating it with the frontend.
  
 ## Contributions and Design Decisions
 Design diagrams for this sprint and previous sprints can be found in the Endgame section of our Contributions and Design Decisions wiki page.
