@@ -39,9 +39,11 @@ The AI assistant is accessible through a popup overlay within MyStudentHub. This
 
 ### Software Design
 During the initial design of Pathforge's planning, we identified that the recommendation engine would require information about the student's completed courses, academic progress, and career interests. To address this dependency, we prioritized MyStudentHub before implementing the Course Recommender. This established a way to collect the information necessary for personalized recommendation.
+
 <img width="434" alt="sysoverview" src="https://github.com/user-attachments/assets/dfec987f-9366-454c-a684-3f4817193cc5" />
 
 For the chatbot during planning, certain questions require input from users while some don't. So the course input field is only displayed when the selected question requires a specific course. This prevents unnecessary information from being displayed and reduces the amount of info the user must provide.
+
 <img width="512" alt="728642099-63cc39c5-f4cb-4780-976d-fb8ed9c1a95f" src="https://github.com/user-attachments/assets/60504e6c-af23-4e6c-9d90-ae2ca372cd0f" />
 
 ### Implementation
