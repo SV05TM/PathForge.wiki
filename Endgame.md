@@ -24,7 +24,7 @@ As mentioned earlier, we used Express.js for backend API requests and the mysql2
 During the meeting with the GTA, we agreed we needed to improve the function of typing in classes for this spring. The GTA mentioned typing in each class for classes taken was far too monotonous. We decided there should be a dropdown that allows users to choose the right class after typing in a few letters and so we implemented it for this final sprint.
 
 ## Contributions and Design Decisions
-Design diagrams for this sprint and previous sprints can be found on our Contributions and Design Decisions wiki page.
+Design diagrams for this sprint and previous sprints can be found in the Endgame section of our Contributions and Design Decisions wiki page.
 
 Kaushal: Worked on the Course Catalog look up feature and the dropdown menu to autofill searches.
 Saul: Implemented automatic retrieval of saved student profile information. 
