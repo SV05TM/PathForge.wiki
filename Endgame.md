@@ -59,6 +59,74 @@ Karby: Worked on the Patriot AI UI and functionality.
 Anirudh: Improved frontend data storage for storing a user's degree progress.
 David: Worked on the Upload Transcript tab and functionality and the ability to confirm classes once the transcript is scraped.
 
+## DAVID
+
+
+**UPDATED CLASS MODULE DIAGRAM**
+
+<img width="512" height="542" alt="updateClassModuleDiagram drawio" src="https://github.com/user-attachments/assets/76c8858c-4454-4ab9-aec4-123d721a7966" />
+
+
+
+**UPDATED TRANSCRIPT UPLOAD SEQUENCE DIAGRAM**
+
+
+<img width="627" height="542" alt="transcriptuploadsequencediagram drawio" src="https://github.com/user-attachments/assets/5320bdd2-25fd-4831-b2b7-11aa92450b46" />
+
+
+
+**CHANGE SELECTED TRANSCRIPT**
+
+
+
+<img width="627" height="542" alt="Change Selected Transcript drawio" src="https://github.com/user-attachments/assets/b57e6a10-76f5-4ddf-a02f-eed61fc6c24d" />
+
+
+
+**UPDATED TRANSCRIPT VALIDATION ACTIVITY DIAGRAM**
+
+
+<img width="592" height="775" alt="newTranscript_PDF_Validation_Activity_Diagram drawio (1)" src="https://github.com/user-attachments/assets/02516da7-bfdc-4228-99e9-c2d597b4bfad" />
+
+## Kaushal
+
+**UPDATED DETAILED CLASS MODULE DIAGRAM**
+
+<img width="500" height="600" alt="IMG_2244" src="https://github.com/user-attachments/assets/df53c71f-49bf-4397-849b-a0b4e78cea91" />
+
+
+**UPDATED CLASS MODULE DIAGRAM**
+
+<img width="500" height="600" alt="IMG_2243" src="https://github.com/user-attachments/assets/1ae1fc67-6e38-4f6b-aa3d-91378dec0cb5" />
+
+
+**UPDATED SEQUENCE DIAGRAM #1**
+
+<img width="500" height="600" alt="IMG_2242" src="https://github.com/user-attachments/assets/600993b3-b530-4067-b64e-a306b001aa52" />
+
+
+**UPDATED SEQUENCE DIAGRAM #2**
+
+<img width="500" height="600" alt="IMG_2241" src="https://github.com/user-attachments/assets/23389a5f-fd60-4099-9a69-9e0cfc376311" />
+
+## Karby
+
+**Layered Architecture Diagram**
+
+<img width="402" height="262" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/bdca82cf-3d0b-4402-bd9c-1fc3861001d3" />
+
+**Sequence Diagram**
+
+<img width="512" height="512" alt="Untitled Diagram drawio-1" src="https://github.com/user-attachments/assets/63cc39c5-f4cb-4780-976d-fb8ed9c1a95f" />
+
+**Activity Diagram**
+
+<img width="492" height="403" alt="diagram4 drawio" src="https://github.com/user-attachments/assets/6f2aa0b6-4e64-4ffb-9a7e-a535dc9f7c56" />
+
+**Component Diagram**
+
+<img width="329" height="332" alt="Untitled Diagram drawio-2" src="https://github.com/user-attachments/assets/5ef44c69-5696-40ff-b390-07230a1a837b" />
+
 ## What's Next for PathForge?
 When continuing PathForge, the next feature we'd likely implement is our last one, the Recommendation Engine. The engine would likely be done using a points based algorithm, assigning points to a class based on how relevant they'd be to the profile.
 For example, for a class like CS480 Artificial Intelligence would get extra points in the algorithm if the user chose AI as their career interest, and the algorithm would be more likely to recommend it.
