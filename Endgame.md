@@ -1,5 +1,3 @@
-# Endgame
-
 ## Change Log
 During this final sprint, we made several changes to our requirements, software design, and implementation to improve usability and functionality of PathForge.
 * We added Patriot AI integration into MyStudentHub to allow student to receive personalized assistance to common questions.
@@ -23,6 +21,16 @@ As mentioned earlier, we used Express.js for backend API requests and the mysql2
 ## Meeting With The GTA
 During the meeting with the GTA, we agreed we needed to improve the function of typing in classes for this spring. The GTA mentioned typing in each class for classes taken was far too monotonous. We decided there should be a dropdown that allows users to choose the right class after typing in a few letters and so we implemented it for this final sprint.
 
+## Takeaways from UX Design, Software Design and Implementation
+### UX Design
+Throughout us developing PathForge, there were several moments during the design where we found a focus on the UX experience shaped our product:
+
+
+
+### Software Design
+
+## Implementation
+ 
 ## Contributions and Design Decisions
 Design diagrams for this sprint and previous sprints can be found in the Endgame section of our Contributions and Design Decisions wiki page.
 
