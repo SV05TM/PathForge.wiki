@@ -39,7 +39,6 @@ During the initial design of Pathforge's planning, we identified that the recomm
 
 For the chatbot during planning, certain questions require input from users while some don't. So the course input field is only displayed when the selected question requires a specific course. This prevents unnecessary information from being displayed and reduces the amount of info the user must provide.
 
-
 ### Implementation
 While working on the actual coding and implementation of our design diagrams, we gained a lot of experience working on both frontend and backend technologies, connecting a website to a database, integrating an external AI service and collaborating through Git-Hub.
 Additionally, we also learned the importance of testing individual components first before integrating with all the other components, such as testing the Patriot AI's connection and functionality before integrating it with the frontend.
